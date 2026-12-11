@@ -5,36 +5,36 @@
 
 ## The story so far
 
-I've grown from analyzing banking operations across **300K+** customer accounts to leading financial planning and analysis at scale. At ICICI Bank, I partnered across **8** stakeholder groups to build dashboards that shaped decisions across **4** divisions. That foundation led me to FleetPride, where I developed data models tracking **$45M** in revenue and cut manual reporting by **30%**, saving **$180K** annually. Now at JPMorgan Chase, I own reporting across **$2B+** in annual consumer banking spend and have delivered insights that shaped **$12M+** in senior leadership planning decisions.
+I started in banking analytics at ICICI, defining KPIs and dashboards for compliance and finance teams across **8 stakeholder groups**. That foundation in translating requirements into metrics shaped everything since. At FleetPride, I scaled from analyzing **8M+ monthly events** in Google Analytics to building **4 Snowflake data models** tracking **$45M in revenue**, then moved into FP&A where the scope expanded dramatically.
 
-Today I focus on turning complex financial data into forecasts and dashboards that drive strategy. I've delivered **$4M** incremental impact for major product launches, identified **$3.2M** in efficiency opportunities, and built the reporting infrastructure that surfaces cost savings and revenue opportunities for leadership. I work across Python, SQL, and Tableau to automate analysis, resolve critical data gaps, and train teams to scale impact.
+Today at JPMorgan Chase, I own revenue and demand analysis for major launches like Mobile Stealth Mode, covering **1.2M active customers**. I've built reporting infrastructure across **$2B+ in annual spend** and led **4 cross-functional automation projects** that surfaced **$1.8M in cost savings**. My focus now is on turning complex financial data into forecasts and scenarios that shape senior leadership planning—I've influenced **$12M+ in strategic decisions** this year alone through structured analysis and clear storytelling.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
 |---|---|---|
-| Mobile Stealth Mode Launch | Revenue and demand analysis for **1.2M** active customers | Designed weekly dashboard; forecasted **$4M** incremental impact |
-| Reporting Automation Program | **4** cross-functional projects; **7** critical gaps resolved | Cut data prep time by **35%**; surfaced **$1.8M** in savings; trained **3** analysts |
-| Consumer Banking Reporting | **4** product lines; **$2B+** annual spend | Built Snowflake and Excel models; shaped **$12M+** in planning decisions |
-| Efficiency Initiatives | **5** projects across Consumer, Product, Operations | Improved financial outlook by estimated **$3.2M**; consensus across **6** teams |
-| FleetPride Revenue Insights | **4** Snowflake models tracking eCommerce and Marketing | **20%** efficiency gain; **30%** cut in manual reporting; **$180K** annual savings |
-| Digital Performance Analysis | **8M+** monthly customer events from Google Analytics | **15%** revenue improvement; **$900K** incremental annual revenue |
+| Mobile Stealth Mode Launch | **1.2M** active customers, revenue and demand analysis | Deployed weekly performance-vs-target dashboard; forecast **$4M** incremental impact |
+| Reporting Automation Program | 4 cross-functional projects, SQL/Python/Alteryx | Resolved 7 critical gaps; cut data prep time **35%**; surfaced **$1.8M** in savings |
+| Consumer Banking Reporting | **$2B+** annual spend across 4 product lines | Built and maintain Snowflake and Excel infrastructure; analysis shaped **$12M+** in leadership planning |
+| Efficiency Initiatives | 5 projects across Consumer, Product, Operations | Identified and executed improvements; estimated **$3.2M** financial impact |
+| FleetPride Revenue Automation | eCommerce and Marketing verticals, **$45M** revenue | 4 Snowflake data models; **20%** efficiency gain; **30%** cut in manual reporting; **$180K** annual savings |
+| Digital Analytics at FleetPride | **8M+** monthly customer events across 5 data sources | **15%** revenue improvement (**$900K** incremental annual); validated root causes via statistical modeling |
 
 <details><summary>Behind Mobile Stealth Mode Launch</summary>
 
-I led revenue and demand analysis for a major mobile product launch covering **1.2M** active customers. Using Python and Tableau, I built a weekly performance-vs-target dashboard that tracked key metrics for leadership and developed a forecast model that estimated **$4M** in incremental impact.
+I led end-to-end analytics for the launch covering **1.2M active customers**. I built a Tableau dashboard that tracked performance against weekly targets for leadership. I forecast a **$4M incremental impact**.
 
 </details>
 
 ## Credentials
 
-- M.S. Business Analytics, Dean Excellence Scholar, The University of Texas at Dallas (*May 2023*)
-- Post Graduate Diploma, Computer Applications, APJ Abdul Kalam University (*Jun 2020*)
-- B.B.A. Marketing, Prestige Institute of Management and Research (*Apr 2019*)
-- Tableau Desktop Specialist
-- Alteryx Designer Core
-- Advanced SQL
-- Google Data Analytics
+- **M.S. Business Analytics**, Dean Excellence Scholar, The University of Texas at Dallas, *May 2023*
+- **Post Graduate Diploma in Computer Applications**, APJ Abdul Kalam University, *Jun 2020*
+- **B.B.A. Marketing**, Prestige Institute of Management and Research, *Apr 2019*
+- **Tableau Desktop Specialist**
+- **Alteryx Designer Core**
+- **Advanced SQL**
+- **Google Data Analytics**
 
 ## What's next
 
@@ -42,7 +42,9 @@ I led revenue and demand analysis for a major mobile product launch covering **1
 
 ## Projects
 
-- [fwaudit](https://github.com/Dev03271998/fwaudit) — Offline firmware image auditor for embedded Linux and IoT that extracts containers in memory under safety limits and reports hardcoded credentials, private…
-- [faultline](https://github.com/Dev03271998/faultline) — A Go chaos-engineering tool with an L4/L7 fault-injection proxy and a YAML experiment runner that verifies a hypothesis, aborts automatically on an SLO breach…
-- [keeper](https://github.com/Dev03271998/keeper) — A Kubernetes operator in Go for scheduled, application-consistent backups of PVC workloads, with CSI snapshot and file-copy drivers, retention policies, S3…
-- [plait](https://github.com/Dev03271998/plait) — A compact declarative infrastructure-as-code engine in Go with an HCL-subset parser, dependency DAG, plan and apply, state locking, crash-safe recovery and…
+- [countback](https://github.com/Dev03271998/countback) — A Tableau-ready DSO analytics project for credit managers and CFOs that separates seasonal sales effects from customer payment behavior.
+- [groupclose](https://github.com/Dev03271998/groupclose) — A DuckDB SQL consolidation project helps finance teams translate multi-currency trial balances, reconcile intercompany activity, and produce auditable group…
+- [tiedout](https://github.com/Dev03271998/tiedout) — A live-formula Excel three-statement model and DCF for finance teams, with tools to verify workbook integrity and test whether named checks catch common…
+- [rootcube](https://github.com/Dev03271998/rootcube) — A Python analytics tool for payment operations teams that separates authorisation-rate changes into traffic mix and rate effects, then identifies likely root…
+- [rangecast](https://github.com/Dev03271998/rangecast) — A Python forecasting tool for hotel FP&A teams that simulates revenue ranges and backtests their coverage against simpler forecast bands.
+- [thirteenweek](https://github.com/Dev03271998/thirteenweek) — A Python-built Excel workbook forecasts 13 weeks of cash receipts and disbursements for a commercial electrical subcontractor using observed contractor payment…
