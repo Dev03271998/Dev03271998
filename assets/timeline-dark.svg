@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="810" viewBox="0 0 960 810" role="img" aria-label="Dev Bhatt: career timeline">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="722" viewBox="0 0 960 722" role="img" aria-label="Dev Bhatt: career timeline">
 <title>Dev Bhatt: career timeline</title>
 <style>
 /* Elements start hidden and animate in, so reduced motion must jump to the end state. */
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
 .fade { opacity: 0; animation: fade .8s ease-out .2s forwards; }
-.track { stroke-dasharray: 634; stroke-dashoffset: 634; animation: draw 2.35s ease-in-out .3s forwards; }
+.track { stroke-dasharray: 546; stroke-dashoffset: 546; animation: draw 2.35s ease-in-out .3s forwards; }
 .m { opacity: 0; animation: pop .5s ease-out forwards; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes fade { to { opacity: 1; } }
@@ -14,51 +14,51 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 }
 </style>
 <text x="0" y="76" font-size="46" font-weight="800" fill="#e6edf3">Dev Bhatt</text>
-<text class="fade" x="0" y="112" font-size="19" fill="#8b949e">Financial analyst turning data into forecasts and leadership decisions for banking.</text>
-<line class="track" x1="150" y1="168" x2="150" y2="802" stroke="#f2cc60" stroke-width="3" stroke-linecap="round"/>
+<text class="fade" x="0" y="112" font-size="19" fill="#8b949e">Financial analyst turning data into forecasts and leadership insights for banking.</text>
+<line class="track" x1="150" y1="168" x2="150" y2="714" stroke="#f2cc60" stroke-width="3" stroke-linecap="round"/>
 <g class="m" style="animation-delay:0.40s">
 <text x="124" y="198" text-anchor="end" font-size="20" font-weight="800" fill="#f2cc60">2025</text>
 <circle cx="150" cy="192" r="10" fill="#f2cc60" stroke="#f2cc60" stroke-width="3"/>
-<rect x="186" y="168" width="766" height="118" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="186" y="168" width="766" height="96" rx="12" fill="#161b22" stroke="#30363d"/>
 <text x="206" y="198" font-size="17" font-weight="700" fill="#e6edf3">Sr. Data Analyst, FP&amp;A</text>
 <text x="932" y="198" text-anchor="end" font-size="13" fill="#8b949e">Aug 2025 – Present</text>
 <text x="206" y="222" font-size="15" font-weight="600" fill="#f2cc60">JP Morgan Chase &amp; Co.</text>
-<text x="206" y="248" font-size="15" fill="#e6edf3">Delivered $4M revenue forecast and 35% reduction in data prep time for Mobile Stealth</text><text x="206" y="270" font-size="15" fill="#e6edf3">Mode launch</text>
+<text x="206" y="248" font-size="15" fill="#e6edf3">Delivered $4M revenue impact and $1.8M cost savings through automation and analysis</text>
 </g>
 <g class="m" style="animation-delay:0.75s">
-<text x="124" y="338" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2024</text>
-<circle cx="150" cy="332" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
-<rect x="186" y="308" width="766" height="118" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="206" y="338" font-size="17" font-weight="700" fill="#e6edf3">Business Intelligence Analyst</text>
-<text x="932" y="338" text-anchor="end" font-size="13" fill="#8b949e">Nov 2024 – Jun 2025</text>
-<text x="206" y="362" font-size="15" font-weight="600" fill="#f2cc60">FleetPride Inc.</text>
-<text x="206" y="388" font-size="15" fill="#e6edf3">Automated reporting across 4 verticals, saving $180K annually and surfacing $2.5M in</text><text x="206" y="410" font-size="15" fill="#e6edf3">pipeline value</text>
+<text x="124" y="316" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2024</text>
+<circle cx="150" cy="310" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
+<rect x="186" y="286" width="766" height="96" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="206" y="316" font-size="17" font-weight="700" fill="#e6edf3">Business Intelligence Analyst</text>
+<text x="932" y="316" text-anchor="end" font-size="13" fill="#8b949e">Nov 2024 – Jun 2025</text>
+<text x="206" y="340" font-size="15" font-weight="600" fill="#f2cc60">FleetPride Inc.</text>
+<text x="206" y="366" font-size="15" fill="#e6edf3">Generated $45M revenue reporting with 20% efficiency gain and $180K annual savings</text>
 </g>
 <g class="m" style="animation-delay:1.10s">
-<text x="124" y="478" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2023</text>
-<circle cx="150" cy="472" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
-<rect x="186" y="448" width="766" height="118" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="206" y="478" font-size="17" font-weight="700" fill="#e6edf3">Digital Analyst</text>
-<text x="932" y="478" text-anchor="end" font-size="13" fill="#8b949e">Nov 2023 – Oct 2024</text>
-<text x="206" y="502" font-size="15" font-weight="600" fill="#f2cc60">FleetPride Inc.</text>
-<text x="206" y="528" font-size="15" fill="#e6edf3">Drove 15% revenue improvement ($900K incremental) through demand and performance</text><text x="206" y="550" font-size="15" fill="#e6edf3">analysis</text>
+<text x="124" y="434" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2023</text>
+<circle cx="150" cy="428" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
+<rect x="186" y="404" width="766" height="96" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="206" y="434" font-size="17" font-weight="700" fill="#e6edf3">Digital Analyst</text>
+<text x="932" y="434" text-anchor="end" font-size="13" fill="#8b949e">Nov 2023 – Oct 2024</text>
+<text x="206" y="458" font-size="15" font-weight="600" fill="#f2cc60">FleetPride Inc.</text>
+<text x="206" y="484" font-size="15" fill="#e6edf3">Drove 15% revenue improvement ($900K incremental) from 8M+ monthly events</text>
 </g>
 <g class="m" style="animation-delay:1.45s">
-<text x="124" y="618" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2019</text>
-<circle cx="150" cy="612" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
-<rect x="186" y="588" width="766" height="118" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="206" y="618" font-size="17" font-weight="700" fill="#e6edf3">Business Analyst</text>
-<text x="932" y="618" text-anchor="end" font-size="13" fill="#8b949e">Jun 2019 – Aug 2020</text>
-<text x="206" y="642" font-size="15" font-weight="600" fill="#f2cc60">ICICI Bank</text>
-<text x="206" y="668" font-size="15" fill="#e6edf3">Delivered dashboards tracking 15+ KPIs across 4 banking divisions, cutting defect</text><text x="206" y="690" font-size="15" fill="#e6edf3">resolution by 10%</text>
+<text x="124" y="552" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2019</text>
+<circle cx="150" cy="546" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
+<rect x="186" y="522" width="766" height="96" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="206" y="552" font-size="17" font-weight="700" fill="#e6edf3">Business Analyst</text>
+<text x="932" y="552" text-anchor="end" font-size="13" fill="#8b949e">Jun 2019 – Aug 2020</text>
+<text x="206" y="576" font-size="15" font-weight="600" fill="#f2cc60">ICICI Bank</text>
+<text x="206" y="602" font-size="15" fill="#e6edf3">Delivered 15+ KPIs across 4 banking divisions for 300K+ customer accounts</text>
 </g>
 <g class="m" style="animation-delay:1.80s">
-<text x="124" y="758" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2023</text>
-<circle cx="150" cy="752" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
-<rect x="186" y="728" width="766" height="74" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="206" y="758" font-size="17" font-weight="700" fill="#e6edf3">M.S. in Business Analytics, Dean Excellence Scho…</text>
-<text x="932" y="758" text-anchor="end" font-size="13" fill="#8b949e">Graduated 2023</text>
-<text x="206" y="782" font-size="15" font-weight="600" fill="#f2cc60">The University of Texas at Dallas</text>
+<text x="124" y="670" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2023</text>
+<circle cx="150" cy="664" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
+<rect x="186" y="640" width="766" height="74" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="206" y="670" font-size="17" font-weight="700" fill="#e6edf3">M.S. in Business Analytics, Dean Excellence Scho…</text>
+<text x="932" y="670" text-anchor="end" font-size="13" fill="#8b949e">Graduated 2023</text>
+<text x="206" y="694" font-size="15" font-weight="600" fill="#f2cc60">The University of Texas at Dallas</text>
 
 </g>
 </svg>
