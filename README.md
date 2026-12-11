@@ -5,36 +5,36 @@
 
 ## The story so far
 
-I started in banking defining metrics for compliance and operations, then moved into digital analytics where I learned to extract signal from millions of customer events. Over the past two years, I've scaled from analyzing single-channel performance to owning **$2B+** in annual spend across product lines, building forecasts that shaped **$12M+** in leadership planning decisions, and automating reporting workflows that freed up **$180K** in analyst capacity annually.
+I've grown from defining KPI frameworks across banking divisions to leading financial planning and analysis at scale. At ICICI Bank, I partnered with **8** stakeholder groups to build dashboards tracking **15+** metrics that shaped decisions across **4** divisions. That foundation led me to FleetPride, where I developed **4** Snowflake data models supporting **$45M** in eCommerce and Marketing revenue, cutting manual reporting by **30%** and saving **$180K** annually. My scope expanded again at JPMorgan Chase, where I now own revenue and demand analysis for major product launches, financial modeling across **$2B+** in annual spend, and cross-functional initiatives that have surfaced **$12M+** in planning opportunities and **$3.2M** in efficiency gains.
 
-Now at JPMorgan Chase, I focus on turning financial data into executable insights. I've delivered revenue analysis for major product launches, identified **$3.2M** in efficiency opportunities across six teams, and built structured models that guide headcount and resource allocation decisions. My work sits at the intersection of SQL, Python, and business acumen—I build the systems that let finance leaders see what's happening and act on it.
+Today I focus on turning complex financial data into forecasts and dashboards that drive leadership decisions. I build structured SQL and Python models that surface strategic insights—whether separating seasonal effects from customer behavior, modeling headcount and resource allocation, or identifying root causes buried in **7** critical reporting gaps. I'm equally comfortable presenting to senior leaders and training junior analysts, and I've learned that the strongest analysis combines technical rigor with clarity about what the numbers mean for the business.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
-|---|---|---|
-| Mobile Stealth Mode Launch | **1.2M** active customers, revenue and demand analysis | Forecasted **$4M** incremental impact; deployed weekly performance dashboard for leadership |
-| Reporting Automation Program | 4 cross-functional projects, **7** critical gaps resolved | **35%** reduction in data prep time; surfaced **$1.8M** in cost savings; trained 3 junior analysts |
-| Consumer Banking Analytics | **4** product lines, **$2B+** annual spend | Built Snowflake and Excel reporting; analysis shaped **$12M+** in senior leadership decisions |
-| Efficiency Initiatives | **5** initiatives across Consumer, Product, Operations | **$3.2M** estimated improvement; consensus built across **6** teams |
-| FleetPride Revenue Reporting | eCommerce and Marketing verticals, **$45M** revenue | **4** Snowflake data models; **20%** efficiency gain, **30%** reduction in manual reporting (**$180K** annual savings) |
-| Digital Performance Analysis | **8M+** monthly customer events, Google Analytics and Looker | **15%** revenue improvement (**$900K** incremental annual); validated root causes via statistical modeling across 6-month cohorts |
+|-----------|-------|---------|
+| Mobile Stealth Mode Launch | Revenue and demand analysis for **1.2M** active customers | Forecast **$4M** incremental impact; deployed weekly performance dashboard for leadership |
+| Reporting Automation Program | **4** cross-functional projects; **7** critical reporting gaps resolved | Cut data prep time by **35%**; surfaced **$1.8M** in cost savings; trained **3** junior analysts |
+| Consumer Banking Financial Reporting | Snowflake and Excel models across **4** product lines; **$2B+** annual spend | Analysis shaped **$12M+** in senior leadership planning decisions |
+| Efficiency Initiatives | **5** initiatives across Consumer, Product, and Operations | Improved financial outlook by estimated **$3.2M**; built consensus across **6** teams |
+| Snowflake Data Models & Automation | **4** models tracking revenue, demand, and cost trends; eCommerce and Marketing verticals | **20%** efficiency gain; **30%** reduction in manual reporting; **$180K** annual savings |
+| Digital Analytics & Revenue Growth | **8M+** monthly customer events from Google Analytics and Looker | **15%** revenue improvement; **$900K** incremental annual revenue |
 
 <details><summary>Behind Mobile Stealth Mode Launch</summary>
 
-I owned revenue and demand analysis for a major product launch covering **1.2M** active customers. Visualized performance trends in Tableau. Forecasted **$4M** incremental revenue impact. Designed and deployed a weekly performance-vs-target dashboard for leadership.
+I led revenue and demand analysis for a major product launch covering **1.2M** active customers. Using Python and Tableau, I built the analytical foundation that forecast a **$4M** incremental impact and designed a weekly performance-vs-target dashboard for leadership.
 
 </details>
 
 ## Credentials
 
-- **M.S. Business Analytics**, Dean Excellence Scholar, The University of Texas at Dallas, *May 2023*
-- **Post Graduate Diploma in Computer Applications**, APJ Abdul Kalam University, *Jun 2020*
-- **B.B.A. Marketing**, Prestige Institute of Management and Research, *Apr 2019*
-- Tableau Desktop Specialist
-- Alteryx Designer Core
-- Advanced SQL
-- Google Data Analytics
+- **M.S. Business Analytics**, Dean Excellence Scholar, The University of Texas at Dallas (*May 2023*)
+- **Post Graduate Diploma**, Computer Applications, APJ Abdul Kalam University (*Jun 2020*)
+- **B.B.A. Marketing**, Prestige Institute of Management and Research (*Apr 2019*)
+- **Tableau Desktop Specialist**
+- **Alteryx Designer Core**
+- **Advanced SQL**
+- **Google Data Analytics**
 
 ## What's next
 
@@ -51,3 +51,4 @@ I owned revenue and demand analysis for a major product launch covering **1.2M**
 - [burstgate](https://github.com/Dev03271998/burstgate) — A Python tool for retail finance teams that validates, renders, verifies, and reliably emails weekly store P&L Excel packs to managers.
 - [bucketroll](https://github.com/Dev03271998/bucketroll) — A Python tool that forecasts charge-offs for consumer lenders by modeling delinquency roll rates and backtesting against a flat loss-rate baseline.
 - [arrwaterfall](https://github.com/Dev03271998/arrwaterfall) — A SaaS ARR bridge for finance and analytics teams that separates renewals, churn, expansion, and FX, with validated Power BI reporting.
+- [stageweights](https://github.com/Dev03271998/stageweights) — A Python and dbt-DuckDB analytics project that replays CRM history to estimate and backtest sales pipeline forecast weights for revenue teams.
