@@ -5,24 +5,24 @@
 
 ## The story so far
 
-I started in banking operations, defining metrics across stakeholder groups and cutting resolution time by **10%** on initiatives covering **300K+** customer accounts. Over the past five years, I've grown into financial planning and analysis, scaling from single-product reporting to managing **$2B+** in annual spend across **4** consumer banking lines and driving forecasts that shaped **$12M+** in senior leadership decisions.
+I started in banking defining metrics for compliance and operations, then moved into digital analytics where I learned to extract signal from millions of customer events. Over the past two years, I've scaled from analyzing single-channel performance to owning **$2B+** in annual spend across product lines, building forecasts that shaped **$12M+** in leadership planning decisions, and automating reporting workflows that freed up **$180K** in analyst capacity annually.
 
-Today I focus on turning complex financial data into actionable insights. At JPMorgan Chase, I've delivered revenue and demand analysis for major product launches, automated reporting workflows that cut data prep time by **35%**, and identified efficiency initiatives worth **$3.2M** in impact. I build models in Python and SQL, design dashboards in Tableau and Looker, and work across teams to unblock business operations and surface strategic opportunities.
+Now at JPMorgan Chase, I focus on turning financial data into executable insights. I've delivered revenue analysis for major product launches, identified **$3.2M** in efficiency opportunities across six teams, and built structured models that guide headcount and resource allocation decisions. My work sits at the intersection of SQL, Python, and business acumen—I build the systems that let finance leaders see what's happening and act on it.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
 |---|---|---|
-| Mobile Stealth Mode Launch | **1.2M** active customers; revenue and demand analysis | Weekly performance-vs-target dashboard; **$4M** incremental impact forecast |
-| Reporting Automation & Root Cause Analysis | **4** cross-functional projects; **7** critical gaps resolved | **35%** reduction in data prep time; **$1.8M** cost savings surfaced; **3** junior analysts trained |
-| Consumer Banking Product Reporting | **4** product lines; **$2B+** annual spend tracked in Snowflake and Excel | Strategic opportunities shaped **$12M+** in leadership planning decisions |
-| Efficiency Initiatives | **5** initiatives across Consumer, Product, and Operations | **$3.2M** estimated improvement; consensus built across **6** teams |
-| FleetPride Revenue & Demand Tracking | eCommerce and Marketing verticals; **$45M** revenue | **20%** efficiency gain; **30%** reduction in manual reporting; **$180K** annual savings |
-| Digital Performance Analysis | **8M+** monthly customer events from Google Analytics and Looker | **15%** revenue improvement; **$900K** incremental annual revenue |
+| Mobile Stealth Mode Launch | **1.2M** active customers, revenue and demand analysis | Forecasted **$4M** incremental impact; deployed weekly performance dashboard for leadership |
+| Reporting Automation Program | 4 cross-functional projects, **7** critical gaps resolved | **35%** reduction in data prep time; surfaced **$1.8M** in cost savings; trained 3 junior analysts |
+| Consumer Banking Analytics | **4** product lines, **$2B+** annual spend | Built Snowflake and Excel reporting; analysis shaped **$12M+** in senior leadership decisions |
+| Efficiency Initiatives | **5** initiatives across Consumer, Product, Operations | **$3.2M** estimated improvement; consensus built across **6** teams |
+| FleetPride Revenue Reporting | eCommerce and Marketing verticals, **$45M** revenue | **4** Snowflake data models; **20%** efficiency gain, **30%** reduction in manual reporting (**$180K** annual savings) |
+| Digital Performance Analysis | **8M+** monthly customer events, Google Analytics and Looker | **15%** revenue improvement (**$900K** incremental annual); validated root causes via statistical modeling across 6-month cohorts |
 
 <details><summary>Behind Mobile Stealth Mode Launch</summary>
 
-I analyzed revenue and demand patterns for a major mobile product launch covering **1.2M** active customers using Python and Tableau. I designed and deployed a weekly dashboard for leadership tracking actual performance against forecast. The insights led to a **$4M** incremental impact forecast.
+I owned revenue and demand analysis for a major product launch covering **1.2M** active customers. Visualized performance trends in Tableau. Forecasted **$4M** incremental revenue impact. Designed and deployed a weekly performance-vs-target dashboard for leadership.
 
 </details>
 
@@ -50,3 +50,4 @@ I analyzed revenue and demand patterns for a major mobile product launch coverin
 - [thirteenweek](https://github.com/Dev03271998/thirteenweek) — A Python-built Excel workbook forecasts 13 weeks of cash receipts and disbursements for a commercial electrical subcontractor using observed contractor payment…
 - [burstgate](https://github.com/Dev03271998/burstgate) — A Python tool for retail finance teams that validates, renders, verifies, and reliably emails weekly store P&L Excel packs to managers.
 - [bucketroll](https://github.com/Dev03271998/bucketroll) — A Python tool that forecasts charge-offs for consumer lenders by modeling delinquency roll rates and backtesting against a flat loss-rate baseline.
+- [arrwaterfall](https://github.com/Dev03271998/arrwaterfall) — A SaaS ARR bridge for finance and analytics teams that separates renewals, churn, expansion, and FX, with validated Power BI reporting.
