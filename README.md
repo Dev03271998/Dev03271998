@@ -5,37 +5,36 @@
 
 ## The story so far
 
-I bring **5+ years** in finance and business analytics. I started in banking analytics at ICICI, where I partnered with **8 stakeholder groups** to deliver dashboards tracking **15+ KPIs** and analyzed data for **$8M+ initiatives** covering **300K+ accounts**. Process improvements cut defect resolution time by **10%**, saving roughly **200 analyst hours per quarter**. After earning my M.S. in Business Analytics as a Dean Excellence Scholar at UT Dallas, I joined FleetPride as a Digital Analyst, analyzing **8M+ monthly events** and leading **4 complex investigations** across **5 data sources**. Performance trends drove a **15% revenue improvement** worth **$900K annually** across **3 product verticals**.
+I started in banking operations, analyzing data for **300K+** customer accounts and process improvements that saved **200 analyst hours** per quarter. I've grown into financial planning and analysis, moving from tactical reporting to strategic forecasting. At FleetPride, I built data models across **$45M** in eCommerce and Marketing revenue, cutting manual reporting by **30%** and saving **$180K** annually.
 
-Today at JPMorgan Chase, I work on consumer banking product lines processing **$2B+ in annual spend**. I delivered revenue and demand analysis for the Mobile Stealth Mode launch covering **1.2M active customers** and forecast a **$4M incremental impact**. I led **4 cross-functional projects** automating reporting, resolved **7 critical reporting gaps** through root cause analysis, cut data prep time by **35%**, and surfaced **$1.8M in cost savings**. I identified and executed **5 efficiency initiatives** improving the financial outlook by an estimated **$3.2M** across Consumer, Product, and Operations, and built models for headcount planning covering **80+ FTEs** with pricing recommendations adopted by Finance leadership.
+Now at JPMorgan Chase, I own financial analysis for consumer banking products processing **$2B+** in annual spend. I've delivered forecasts and dashboards that shaped **$12M+** in senior leadership planning decisions, identified **$3.2M** in efficiency opportunities, and led cross-functional automation projects that cut data prep time by **35%**. I focus on turning messy financial data into clear, actionable insights that move the business forward.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
-|------------|-------|---------|
-| Mobile Stealth Mode Launch | Revenue and demand analysis for **1.2M active customers** using Python and Tableau | Forecast **$4M incremental impact** |
-| Reporting Automation & Root Cause Analysis | Led **4 cross-functional projects** automating reporting; resolved **7 critical gaps** | Cut data prep time by **35%**, surfaced **$1.8M cost savings**, trained **3 junior analysts** |
-| Consumer Banking Product Reporting | Built and maintain Snowflake and Excel reporting across **4 product lines** processing **$2B+ annual spend** | Analysis surfaced strategic opportunities shaping **$12M+** in senior leadership planning decisions |
-| FleetPride Revenue & Demand Models | Developed **4 Snowflake data models** and Excel tools tracking eCommerce and Marketing verticals generating **$45M revenue** | Reporting automation drove **20% efficiency gain** and **30% cut in manual reporting**, saving **$180K annually** |
-| FleetPride Digital Performance Analysis | Analyzed **8M+ monthly customer events** from Google Analytics and Looker; led **4 complex investigations** across **5 data sources** | **15% revenue improvement** (**$900K incremental annual revenue**) |
-| ICICI Bank KPI Dashboards | Partnered with Finance, Compliance, and IT across **8 stakeholder groups**; analyzed data for **$8M+ initiatives** covering **300K+ accounts** | Delivered dashboards tracking **15+ KPIs** adopted by senior management across **4 banking divisions**; process improvements cut defect resolution time by **10%**, saving approximately **200 analyst hours per quarter** |
+|---|---|---|
+| Mobile Stealth Mode Launch | Revenue and demand analysis for **1.2M** active customers | Weekly performance-vs-target dashboard; **$4M** incremental impact forecast |
+| Reporting Automation Program | 4 cross-functional projects across consumer banking | **35%** faster data prep; **$1.8M** cost savings surfaced; trained 3 junior analysts |
+| Financial Outlook Efficiency | 5 initiatives across Consumer, Product, Operations | **$3.2M** estimated improvement; consensus built across 6 teams |
+| Headcount & Resource Planning | **80+ FTEs** on TAP-a-Card initiative | Pricing recommendations adopted by Finance leadership across 3 business verticals |
+| Revenue & Demand Tracking | eCommerce and Marketing verticals; **$45M** revenue | **20%** efficiency gain; **30%** reduction in manual reporting; **$180K** annual savings |
+| Performance Analytics | **8M+** monthly customer events from Google Analytics | **15%** revenue improvement (**$900K** incremental annual revenue) |
 
-<details>
-<summary>Behind Mobile Stealth Mode Launch</summary>
+<details><summary>Behind Mobile Stealth Mode Launch</summary>
 
-I delivered revenue and demand analysis for the Mobile Stealth Mode launch covering **1.2M active customers** using Python and Tableau and forecast a **$4M incremental impact**.
+I led revenue and demand analysis for the Mobile Stealth Mode launch covering **1.2M** active customers. Using Python and Tableau, I built a weekly performance-vs-target dashboard for leadership and developed a forecast model that estimated **$4M** in incremental impact.
 
 </details>
 
 ## Credentials
 
-- **M.S. Business Analytics**, Dean Excellence Scholar – *The University of Texas at Dallas, May 2023*
-- **Post Graduate Diploma Computer Applications** – *APJ Abdul Kalam University, Jun 2020*
-- **B.B.A. Marketing** – *Prestige Institute of Management and Research, Apr 2019*
-- **Tableau Desktop Specialist**
-- **Alteryx Designer Core**
-- **Advanced SQL**
-- **Google Data Analytics**
+- M.S. Business Analytics, Dean Excellence Scholar, The University of Texas at Dallas (*May 2023*)
+- Post Graduate Diploma, Computer Applications, APJ Abdul Kalam University (*Jun 2020*)
+- B.B.A. Marketing, Prestige Institute of Management and Research (*Apr 2019*)
+- Tableau Desktop Specialist
+- Alteryx Designer Core
+- Advanced SQL
+- Google Data Analytics
 
 ## What's next
 
@@ -45,7 +44,6 @@ I delivered revenue and demand analysis for the Mobile Stealth Mode launch cover
 
 - [sbomlens](https://github.com/Dev03271998/sbomlens) — An offline Rust SBOM toolkit that reads CycloneDX and SPDX, diffs releases, matches components to OSV using per-ecosystem version rules, applies OpenVEX and…
 - [driftlens](https://github.com/Dev03271998/driftlens) — Go library and CLI that classifies drift between Git desired state and live Kubernetes objects, separating pending Git changes from manual edits, hot-patches…
-- [netreach](https://github.com/Dev03271998/netreach) — A Go network reachability analyser for AWS-style VPC snapshots that uses interval arithmetic over CIDR and port ranges to explain exactly why traffic is…
 - [fwaudit](https://github.com/Dev03271998/fwaudit) — Offline firmware image auditor for embedded Linux and IoT that extracts containers in memory under safety limits and reports hardcoded credentials, private…
 - [faultline](https://github.com/Dev03271998/faultline) — A Go chaos-engineering tool with an L4/L7 fault-injection proxy and a YAML experiment runner that verifies a hypothesis, aborts automatically on an SLO breach…
 - [solsentry](https://github.com/Dev03271998/solsentry) — A static security analyzer for Solidity that builds control-flow graphs from the solc compact JSON AST and reports eight smart-contract bug classes as text…
