@@ -5,32 +5,32 @@
 
 ## The story so far
 
-I've grown from analyzing banking operations across **8** stakeholder groups to leading financial planning and analysis at scale. At JPMorgan Chase, I now own revenue and demand analysis for **1.2M** active customers, build reporting infrastructure processing **$2B+** in annual spend, and shape **$12M+** in senior leadership planning decisions. My work combines statistical rigor with business storytelling—turning raw data into forecasts, dashboards, and recommendations that move the needle on strategy and operations.
+I started in banking operations, defining metrics across stakeholder groups and cutting resolution time by **10%** on initiatives covering **300K+** customer accounts. Over the past five years, I've grown into financial planning and analysis, scaling from single-product reporting to managing **$2B+** in annual spend across **4** consumer banking lines and driving forecasts that shaped **$12M+** in senior leadership decisions.
 
-Today I focus on automating the work that slows finance teams down. I've resolved **7** critical reporting gaps and cut data prep time by **35%**. Whether it's forecasting incremental revenue, identifying cost savings, or unblocking cross-functional initiatives, I work backward from the business question to design the analysis, then present findings with the confidence that comes from validated data.
+Today I focus on turning complex financial data into actionable insights. At JPMorgan Chase, I've delivered revenue and demand analysis for major product launches, automated reporting workflows that cut data prep time by **35%**, and identified efficiency initiatives worth **$3.2M** in impact. I build models in Python and SQL, design dashboards in Tableau and Looker, and work across teams to unblock business operations and surface strategic opportunities.
 
 ## Milestone work
 
 | Initiative | Scope | Outcome |
 |---|---|---|
-| Mobile Stealth Mode Launch | **1.2M** active customers, revenue and demand analysis | Forecast **$4M** incremental impact; deployed weekly performance-vs-target dashboard for leadership |
-| Reporting Automation & Root Cause Analysis | **4** cross-functional projects; **7** critical gaps resolved | **35%** cut in data prep time; surfaced **$1.8M** in cost savings; trained **3** junior analysts |
-| Consumer Banking Reporting Infrastructure | **4** product lines; **$2B+** annual spend | Built and maintain Snowflake and Excel reporting; analysis shaped **$12M+** in leadership planning decisions |
-| Efficiency Initiatives | **5** initiatives across Consumer, Product, Operations | **$3.2M** estimated improvement; consensus built across **6** teams |
-| FleetPride Revenue & Demand Analytics | eCommerce and Marketing verticals; **$45M** revenue | **20%** efficiency gain; **30%** cut in manual reporting; **$180K** annual savings in analyst hours |
-| Digital Performance Analysis | **8M+** monthly customer revenue and demand events | **15%** revenue improvement; **$900K** incremental annual revenue |
+| Mobile Stealth Mode Launch | **1.2M** active customers; revenue and demand analysis | Weekly performance-vs-target dashboard; **$4M** incremental impact forecast |
+| Reporting Automation & Root Cause Analysis | **4** cross-functional projects; **7** critical gaps resolved | **35%** reduction in data prep time; **$1.8M** cost savings surfaced; **3** junior analysts trained |
+| Consumer Banking Product Reporting | **4** product lines; **$2B+** annual spend tracked in Snowflake and Excel | Strategic opportunities shaped **$12M+** in leadership planning decisions |
+| Efficiency Initiatives | **5** initiatives across Consumer, Product, and Operations | **$3.2M** estimated improvement; consensus built across **6** teams |
+| FleetPride Revenue & Demand Tracking | eCommerce and Marketing verticals; **$45M** revenue | **20%** efficiency gain; **30%** reduction in manual reporting; **$180K** annual savings |
+| Digital Performance Analysis | **8M+** monthly customer events from Google Analytics and Looker | **15%** revenue improvement; **$900K** incremental annual revenue |
 
 <details><summary>Behind Mobile Stealth Mode Launch</summary>
 
-I led analysis for the Mobile Stealth Mode launch covering **1.2M** active customers. Using Python and Tableau, I built revenue and demand models that forecast a **$4M** incremental impact. I designed and deployed a weekly performance-vs-target dashboard for leadership.
+I analyzed revenue and demand patterns for a major mobile product launch covering **1.2M** active customers using Python and Tableau. I designed and deployed a weekly dashboard for leadership tracking actual performance against forecast. The insights led to a **$4M** incremental impact forecast.
 
 </details>
 
 ## Credentials
 
-- M.S. Business Analytics, Dean Excellence Scholar, The University of Texas at Dallas (*May 2023*)
-- Post Graduate Diploma, Computer Applications, APJ Abdul Kalam University (*Jun 2020*)
-- B.B.A. Marketing, Prestige Institute of Management and Research (*Apr 2019*)
+- **M.S. Business Analytics**, Dean Excellence Scholar, The University of Texas at Dallas, *May 2023*
+- **Post Graduate Diploma in Computer Applications**, APJ Abdul Kalam University, *Jun 2020*
+- **B.B.A. Marketing**, Prestige Institute of Management and Research, *Apr 2019*
 - Tableau Desktop Specialist
 - Alteryx Designer Core
 - Advanced SQL
@@ -49,3 +49,4 @@ I led analysis for the Mobile Stealth Mode launch covering **1.2M** active custo
 - [rangecast](https://github.com/Dev03271998/rangecast) — A Python forecasting tool for hotel FP&A teams that simulates revenue ranges and backtests their coverage against simpler forecast bands.
 - [thirteenweek](https://github.com/Dev03271998/thirteenweek) — A Python-built Excel workbook forecasts 13 weeks of cash receipts and disbursements for a commercial electrical subcontractor using observed contractor payment…
 - [burstgate](https://github.com/Dev03271998/burstgate) — A Python tool for retail finance teams that validates, renders, verifies, and reliably emails weekly store P&L Excel packs to managers.
+- [bucketroll](https://github.com/Dev03271998/bucketroll) — A Python tool that forecasts charge-offs for consumer lenders by modeling delinquency roll rates and backtesting against a flat loss-rate baseline.
