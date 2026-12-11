@@ -14,7 +14,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 }
 </style>
 <text x="0" y="76" font-size="46" font-weight="800" fill="#1f2328">Dev Bhatt</text>
-<text class="fade" x="0" y="112" font-size="19" fill="#59636e">Financial analyst turning data into forecasts and leadership insights for banking.</text>
+<text class="fade" x="0" y="112" font-size="19" fill="#59636e">Financial analyst turning data into forecasts and leadership decisions for banking.</text>
 <line class="track" x1="150" y1="168" x2="150" y2="714" stroke="#bf8700" stroke-width="3" stroke-linecap="round"/>
 <g class="m" style="animation-delay:0.40s">
 <text x="124" y="198" text-anchor="end" font-size="20" font-weight="800" fill="#bf8700">2025</text>
@@ -23,7 +23,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text x="206" y="198" font-size="17" font-weight="700" fill="#1f2328">Sr. Data Analyst, FP&amp;A</text>
 <text x="932" y="198" text-anchor="end" font-size="13" fill="#59636e">Aug 2025 – Present</text>
 <text x="206" y="222" font-size="15" font-weight="600" fill="#bf8700">JP Morgan Chase &amp; Co.</text>
-<text x="206" y="248" font-size="15" fill="#1f2328">Delivered $4M revenue impact and $1.8M cost savings through automation and analysis</text>
+<text x="206" y="248" font-size="15" fill="#1f2328">Delivered $4M revenue forecast and 35% faster reporting for Mobile Stealth Mode launch</text>
 </g>
 <g class="m" style="animation-delay:0.75s">
 <text x="124" y="316" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2024</text>
@@ -32,7 +32,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text x="206" y="316" font-size="17" font-weight="700" fill="#1f2328">Business Intelligence Analyst</text>
 <text x="932" y="316" text-anchor="end" font-size="13" fill="#59636e">Nov 2024 – Jun 2025</text>
 <text x="206" y="340" font-size="15" font-weight="600" fill="#bf8700">FleetPride Inc.</text>
-<text x="206" y="366" font-size="15" fill="#1f2328">Generated $45M revenue reporting with 20% efficiency gain and $180K annual savings</text>
+<text x="206" y="366" font-size="15" fill="#1f2328">Automated reporting across 4 product lines, surfacing $1.8M in cost savings</text>
 </g>
 <g class="m" style="animation-delay:1.10s">
 <text x="124" y="434" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2023</text>
@@ -41,7 +41,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text x="206" y="434" font-size="17" font-weight="700" fill="#1f2328">Digital Analyst</text>
 <text x="932" y="434" text-anchor="end" font-size="13" fill="#59636e">Nov 2023 – Oct 2024</text>
 <text x="206" y="458" font-size="15" font-weight="600" fill="#bf8700">FleetPride Inc.</text>
-<text x="206" y="484" font-size="15" fill="#1f2328">Drove 15% revenue improvement ($900K incremental) from 8M+ monthly events</text>
+<text x="206" y="484" font-size="15" fill="#1f2328">Generated $900K incremental annual revenue through 8M+ event analysis</text>
 </g>
 <g class="m" style="animation-delay:1.45s">
 <text x="124" y="552" text-anchor="end" font-size="20" font-weight="800" fill="#59636e">2019</text>
