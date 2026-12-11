@@ -23,25 +23,25 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text x="206" y="198" font-size="17" font-weight="700" fill="#e6edf3">Sr. Data Analyst, FP&amp;A</text>
 <text x="932" y="198" text-anchor="end" font-size="13" fill="#8b949e">Aug 2025 – Present</text>
 <text x="206" y="222" font-size="15" font-weight="600" fill="#f2cc60">JP Morgan Chase &amp; Co.</text>
-<text x="206" y="248" font-size="15" fill="#e6edf3">Delivered $4M revenue impact for Mobile Stealth Mode launch; automated reporting saved</text><text x="206" y="270" font-size="15" fill="#e6edf3">$1.8M</text>
+<text x="206" y="248" font-size="15" fill="#e6edf3">Forecast $4M incremental impact for Mobile launch; automated reporting surfaced $1.8M</text><text x="206" y="270" font-size="15" fill="#e6edf3">in cost savings</text>
 </g>
 <g class="m" style="animation-delay:0.75s">
 <text x="124" y="338" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2024</text>
 <circle cx="150" cy="332" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
-<rect x="186" y="308" width="766" height="118" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="186" y="308" width="766" height="96" rx="12" fill="#161b22" stroke="#30363d"/>
 <text x="206" y="338" font-size="17" font-weight="700" fill="#e6edf3">Business Intelligence Analyst</text>
 <text x="932" y="338" text-anchor="end" font-size="13" fill="#8b949e">Nov 2024 – Jun 2025</text>
 <text x="206" y="362" font-size="15" font-weight="600" fill="#f2cc60">FleetPride Inc.</text>
-<text x="206" y="388" font-size="15" fill="#e6edf3">Built Snowflake models for $45M revenue verticals; 20% efficiency gain, $180K annual</text><text x="206" y="410" font-size="15" fill="#e6edf3">savings</text>
+<text x="206" y="388" font-size="15" fill="#e6edf3">Built Snowflake models for $45M revenue; 20% efficiency gain, $180K annual savings</text>
 </g>
 <g class="m" style="animation-delay:1.10s">
-<text x="124" y="478" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2023</text>
-<circle cx="150" cy="472" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
-<rect x="186" y="448" width="766" height="96" rx="12" fill="#161b22" stroke="#30363d"/>
-<text x="206" y="478" font-size="17" font-weight="700" fill="#e6edf3">Digital Analyst</text>
-<text x="932" y="478" text-anchor="end" font-size="13" fill="#8b949e">Nov 2023 – Oct 2024</text>
-<text x="206" y="502" font-size="15" font-weight="600" fill="#f2cc60">FleetPride Inc.</text>
-<text x="206" y="528" font-size="15" fill="#e6edf3">Analyzed 8M+ monthly events; drove 15% revenue improvement ($900K incremental)</text>
+<text x="124" y="456" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2023</text>
+<circle cx="150" cy="450" r="7" fill="#0d1117" stroke="#f2cc60" stroke-width="3"/>
+<rect x="186" y="426" width="766" height="118" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="206" y="456" font-size="17" font-weight="700" fill="#e6edf3">Digital Analyst</text>
+<text x="932" y="456" text-anchor="end" font-size="13" fill="#8b949e">Nov 2023 – Oct 2024</text>
+<text x="206" y="480" font-size="15" font-weight="600" fill="#f2cc60">FleetPride Inc.</text>
+<text x="206" y="506" font-size="15" fill="#e6edf3">Analyzed 8M+ monthly events; drove 15% revenue improvement ($900K incremental annual</text><text x="206" y="528" font-size="15" fill="#e6edf3">revenue)</text>
 </g>
 <g class="m" style="animation-delay:1.45s">
 <text x="124" y="596" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2019</text>
@@ -50,7 +50,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text x="206" y="596" font-size="17" font-weight="700" fill="#e6edf3">Business Analyst</text>
 <text x="932" y="596" text-anchor="end" font-size="13" fill="#8b949e">Jun 2019 – Aug 2020</text>
 <text x="206" y="620" font-size="15" font-weight="600" fill="#f2cc60">ICICI Bank</text>
-<text x="206" y="646" font-size="15" fill="#e6edf3">Defined 15+ KPIs across 4 banking divisions; cut defect resolution time by 10%</text>
+<text x="206" y="646" font-size="15" fill="#e6edf3">Defined KPI dashboards across 4 banking divisions; cut defect resolution by 10%</text>
 </g>
 <g class="m" style="animation-delay:1.80s">
 <text x="124" y="714" text-anchor="end" font-size="20" font-weight="800" fill="#8b949e">2023</text>
